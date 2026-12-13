@@ -54,7 +54,7 @@ return {
             Cover = "",
             CoverURL = BASE .. "/covers/part5/harbiden_sekermis_cover.jpg",
             AudioURL = BASE .. "/music/part4/qimp_yung_ouzo_harbiden_sekermis.mp3",
-            CacheName = "qimp_2_9.mp3",
+            CacheName = "qimp_yung_ouzo_harbiden_sekermis.mp3",
         },
 		{
 			Name = "2ELATES - DEHA INC.",
